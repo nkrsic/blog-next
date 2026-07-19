@@ -26,3 +26,15 @@ body {
   color: var(--foreground);
   font-family: 'Roboto', sans-serif;
 }
+
+p {
+  font-family: inherit;
+  border: 1px dashed red;
+}
+
+ul {
+  border: 2px dashed green;
+  background-color: orange;
+  font-size: 1rem;
+  font-family: "Roboto", sans-serif;
+}

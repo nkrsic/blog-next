@@ -31,8 +31,6 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
 
-  console.log(`roboto.variable: ${roboto.variable}`);
-
   return (
     <html lang="en">
       <body
